@@ -97,7 +97,113 @@ func emit(...args: Array) -> void:
 ```
 The observer pattern is a one-to-many connection system that allows functions to subscribe and unsubscribe from the event and allows scripts to publish/emit/notify subscribers of the event occuring. It should be known that an observer pattern already exists in Godot via the "signal" system which is already deeply connected to every Node in Godot by default.
 
-In this project, the implementation of the observer pattern is [TBD]. 
+In this project, the implementation of the observer pattern is used primarily in Enemy logic. Firstly, as described prior, an observer is emitted when an enemy hits a wall in order to switch its direction. This is achieved in the EventBus and is subscribed to by every enemy in the scene in their LeftState and RightState (which will be defined below). Secondly, an observer is emitted when an enemy dies. In the current build, this updates the UI to add 100 score every time.
+
+## State Pattern Architecture
+```python
+@abstract class_name EnemyState
+
+extends RefCounted
+
+var controller: Enemy
+
+func _init(controller: Enemy) -> void:
+	self.controller = controller
+
+@abstract func update_motion(delta: float)
+```
+The State pattern is a way of delegating state switching logic to individual classes rather than using large switch/if clauses to parse the logic in one massive class. It is very useful for objects that have many states that need sound logic for swapping.
+
+In each enemy, there is a reference to a state of type EnemyState as shown below. Every process update, the state updates the enemy's motion and checks whether the state should be switched.
+```python
+var state: EnemyState
+var health_component: HealthComponent
+
+func _ready() -> void:
+	state = RightState.new(self)
+	
+	health_component = HealthComponent.new()
+	health_component.set_max_health(1, true)
+	health_component.dead.connect(_die)
+
+func switch_state(new_state: EnemyState):
+	state = new_state
+
+func _process(delta: float) -> void:
+	state.update_motion(delta)
+	
+	try_shoot_bullet(bullet_shot_chance * delta)
+```
+LeftState makes the controller move left using the custom TopDownController2D class (made by me). RightState does the opposite, and both emit the any_enemy_hits_wall observer when colliding with an object when get_slide_collision_count() is greater than 0. DownwardState is much simpler, moving down over some time given by Enemy.move_down_time before switching states according to the boolean Enemy.moving_right.
+```python
+class_name LeftState
+
+extends EnemyState
+
+var buffer: float = 1.0
+var time_elapsed: float = 0.0
+
+func _init(controller: Enemy) -> void:
+	super._init(controller)
+	EventBus.any_enemy_hits_wall.subscribe(switch_to_downward)
+
+func update_motion(delta: float):
+	time_elapsed += delta
+	
+	controller.move_controller(Vector2.LEFT)
+	if time_elapsed < buffer:
+		return
+	if controller.get_slide_collision_count() > 0:
+		EventBus.any_enemy_hits_wall.emit()
+
+func switch_to_downward():
+	controller.moving_right = true
+	controller.switch_state(DownwardState.new(controller))
+```
+```python
+class_name RightState
+
+extends EnemyState
+
+var buffer: float = 1.0
+var time_elapsed: float = 0.0
+
+func _init(controller: Enemy) -> void:
+	super._init(controller)
+	EventBus.any_enemy_hits_wall.subscribe(switch_to_downward)
+
+func update_motion(delta: float):
+	time_elapsed += delta
+	
+	controller.move_controller(Vector2.RIGHT)
+	if time_elapsed < buffer:
+		return
+	if controller.get_slide_collision_count() > 0:
+		EventBus.any_enemy_hits_wall.emit()
+
+func switch_to_downward():
+	controller.moving_right = false
+	controller.switch_state(DownwardState.new(controller))
+```
+```python
+class_name DownwardState
+
+extends EnemyState
+
+var time_elapsed: float = 0.0
+
+func update_motion(delta: float):
+	controller.move_controller(Vector2.DOWN)
+	time_elapsed += delta
+	if time_elapsed > controller.move_down_time:
+		switch_to_horizontal()
+
+func switch_to_horizontal():
+	if controller.moving_right:
+		controller.switch_state(RightState.new(controller))
+	else:
+		controller.switch_state(LeftState.new(controller))
+```
 
 ## Object Pooling Architecture
 ```python
