@@ -5,6 +5,8 @@ const SCENE_PATHS: Dictionary = {
 	# Enemies
 	
 	# Bullets
+	"player_bullet" : "uid://dma2vf2qwrlt",
+	"enemy_bullet" : "",
 	
 	# Scenes
 	"main_scene" : "uid://dfi7sud2ms6ii",

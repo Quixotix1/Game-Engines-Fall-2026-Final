@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://csa2qefmnqf2a"]
+
+[ext_resource type="Script" uid="uid://7agcyibxu8sm" path="res://Scripts/Bullets/bullet.gd" id="1_wpoer"]
+[ext_resource type="Texture2D" uid="uid://dsqswlusqr4rf" path="res://Sprites/enemy_bullet.png" id="2_wpoer"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0ygg4"]
+radius = 5.0
+height = 16.0
+
+[node name="PlayerBullet" type="Area2D" unique_id=1444051060]
+collision_layer = 8
+collision_mask = 5
+script = ExtResource("1_wpoer")
+velocity = -2.0
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=228242935]
+texture = ExtResource("2_wpoer")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=236918993]
+shape = SubResource("CapsuleShape2D_0ygg4")
