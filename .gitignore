@@ -1,0 +1,25 @@
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+addons/godot_component_system/bin/android/libgodot_component_system.android.template_release.arm32.single.so
+addons/godot_component_system/bin/android/libgodot_component_system.android.template_release.arm64.single.so
+addons/godot_component_system/bin/android/libgodot_component_system.android.template_release.x86_32.single.so
+addons/godot_component_system/bin/android/libgodot_component_system.android.template_release.x86_64.single.so
+addons/godot_component_system/bin/ios/libgodot_component_system.ios.template_release.single.xcframework/ios-arm64/libgodot_component_system.ios.template_release.single.framework/libgodot_component_system.ios.template_release.single
+addons/godot_component_system/bin/ios/libgodot_component_system.ios.template_release.single.xcframework/ios-arm64/libgodot_component_system.ios.template_release.single.framework/Info.plist
+addons/godot_component_system/bin/macos/libgodot_component_system.macos.template_release.single.framework/libgodot_component_system.macos.template_release.single
+addons/godot_component_system/bin/macos/libgodot_component_system.macos.template_release.single.framework/Resources/Info.plist
