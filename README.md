@@ -241,7 +241,38 @@ func pull_from_pool() -> Node:
 ```
 The object pooling architecture is an optimization mechanism that creates and pulls objects from a pre-generated pool, avoiding outright object destruction in favour of deactivating/disabling the object for later. While very efficient in Unity and Unreal Engine among other engines, Godot projects do not benefit substantially from object pooling as construction/destruction is very lightweight and objects are fundamentally organized in such a way that makes object pooling mostly obsolete.
 
-In this project, the implementation of the object pooling pattern is [TBD]. 
+In this project, the implementation of the object pooling pattern is used for the player's bullets. In truth, because I am fully aware this isn't a significant benefit, I only added it for one purpose and wanted to keep it deeply separated from most functionality that I knew would grow particularly complicated. In the Player class, when the player presses the "x" button (in this case, either [C] or [J]), a bullet would be pulled from the FactoryPool variable "bullet_pool" and set to the player's position. Because the bullet class handles velocity, this is all of the logic used for object pooling.
+```python
+func _process(delta: float) -> void:
+	move_controller(Vector2(Input.get_axis("left", "right"), 0))
+	if Input.is_action_just_pressed("x"):
+		var bullet = bullet_pool.pull_from_pool()
+		bullet.position = self.position
+```
+
+## Dirty Flag Architecture
+```python
+extends Control
+
+@export var score_label: RichTextLabel
+
+var score: int = 0
+var update: bool = true
+
+func _ready() -> void:
+	EventBus.enemy_dies.subscribe(update_score)
+
+func _process(delta: float) -> void:
+	if not update:
+		return
+	score_label.set_text("Score: " + str(score))
+	update = false
+
+func update_score() -> void:
+	score += 100
+	update = true
+```
+The dirty flag implementation in this project is mostly limited to the UI Manager. When an observer is emitted that calls one of the necessary update functions in the UI (in this case, just the update_score() function), the flag is set to true and process is called once. Then, the update flag is set to false until it needs to be updated again. The implementation would grow more complex with the project, but the UI in this game is very simple and so not much is required to maintain it.
 
 ## Plugin Architecture
 ```HealthComponent.hpp
@@ -440,3 +471,24 @@ void HealthComponent::revive(int revived_health) {
 }
 ```
 The above scripts are used as my plugin of choice. It is a HealthComponent I made that effectively enables the developer to add health assignment, management, and revival mechanics very easily. It is very deeply ingrained with error detection to avoid any unwanted behaviour and utilizes encapsulation in a way that isn't normally available in GD Script (including the entirely private is_dead and current_health variables).
+
+The HealthComponent is used for the enemies and the player in this project. While none of the bodies in this game have more than one hitpoint, the destruction mechanism works fine as a means of detecting when an enemy or the player should be removed from the scene (i.e. destroyed).
+
+```python
+# snippet from player class
+var health_component: HealthComponent
+
+func _ready() -> void:
+	health_component = HealthComponent.new()
+	health_component.set_max_health(1, true)
+	health_component.dead.connect(_die)
+```
+```python
+# snippet from enemy class
+var health_component: HealthComponent
+
+func _ready() -> void:
+	health_component = HealthComponent.new()
+	health_component.set_max_health(1, true)
+	health_component.dead.connect(_die)
+```
