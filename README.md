@@ -492,3 +492,7 @@ func _ready() -> void:
 	health_component.set_max_health(1, true)
 	health_component.dead.connect(_die)
 ```
+## References
+Win confetti animation: https://pixabay.com/gifs/congratulations-party-confetti-7600/
+Tool used to parse GIF: https://ezgif.com/
+Movement controller: My unreleased "Ultimate Programming Template" in Godot 4.7.
