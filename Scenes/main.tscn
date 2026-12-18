@@ -4,7 +4,92 @@
 [ext_resource type="Script" uid="uid://bw8pmnaun7dcg" path="res://Scripts/Movement/player.gd" id="2_8gbba"]
 [ext_resource type="Texture2D" uid="uid://b6h4cfhac071k" path="res://Sprites/guy.png" id="3_jjvhh"]
 [ext_resource type="Script" uid="uid://bvmys1fjmei6w" path="res://Scripts/Utilities/factory_pool.gd" id="4_kry3j"]
-[ext_resource type="PackedScene" uid="uid://08svpvm1x26l" path="res://Scenes/Objects/enemy.tscn" id="5_kry3j"]
+[ext_resource type="PackedScene" uid="uid://d4al2eocsyjj0" path="res://Scenes/Objects/spooky_enemy.tscn" id="5_kry3j"]
+[ext_resource type="PackedScene" uid="uid://63b8surqt1dm" path="res://Scenes/Objects/angry_enemy.tscn" id="6_21xkr"]
+[ext_resource type="PackedScene" uid="uid://08svpvm1x26l" path="res://Scenes/Objects/basic_enemy.tscn" id="7_6bp64"]
+[ext_resource type="Texture2D" uid="uid://brwn7oew41r2w" path="res://Sprites/Gifs/confetti-png-frames/frame_000.png" id="8_33qc4"]
+[ext_resource type="Script" uid="uid://dclxs4cec7qg6" path="res://Scripts/Utilities/confetti.gd" id="8_344ge"]
+[ext_resource type="Texture2D" uid="uid://b4birdtm1xhjr" path="res://Sprites/Gifs/confetti-png-frames/frame_001.png" id="9_e6rcu"]
+[ext_resource type="Texture2D" uid="uid://cat0m6log28w" path="res://Sprites/Gifs/confetti-png-frames/frame_002.png" id="10_p4gyq"]
+[ext_resource type="Texture2D" uid="uid://cmdyx5kb7xivl" path="res://Sprites/Gifs/confetti-png-frames/frame_003.png" id="11_32dfi"]
+[ext_resource type="Texture2D" uid="uid://g0h84a11piej" path="res://Sprites/Gifs/confetti-png-frames/frame_004.png" id="12_cf2bd"]
+[ext_resource type="Texture2D" uid="uid://ds865p38yv4k8" path="res://Sprites/Gifs/confetti-png-frames/frame_005.png" id="13_lpdpw"]
+[ext_resource type="Texture2D" uid="uid://cm2cw2udxseqv" path="res://Sprites/Gifs/confetti-png-frames/frame_006.png" id="14_jrou0"]
+[ext_resource type="Texture2D" uid="uid://b11h2gh6fikfg" path="res://Sprites/Gifs/confetti-png-frames/frame_007.png" id="15_j2g22"]
+[ext_resource type="Texture2D" uid="uid://d1xeiulivtpul" path="res://Sprites/Gifs/confetti-png-frames/frame_008.png" id="16_phube"]
+[ext_resource type="Texture2D" uid="uid://oc2xvo4qguqm" path="res://Sprites/Gifs/confetti-png-frames/frame_009.png" id="17_t014q"]
+[ext_resource type="Texture2D" uid="uid://dsjkqjw6ylo2c" path="res://Sprites/Gifs/confetti-png-frames/frame_010.png" id="18_nb1ia"]
+[ext_resource type="Texture2D" uid="uid://ltgcwuct5pt1" path="res://Sprites/Gifs/confetti-png-frames/frame_011.png" id="19_3ahwd"]
+[ext_resource type="Texture2D" uid="uid://ch3rbpfh520i0" path="res://Sprites/Gifs/confetti-png-frames/frame_012.png" id="20_b4xsn"]
+[ext_resource type="Texture2D" uid="uid://bjj6xcolw70e" path="res://Sprites/Gifs/confetti-png-frames/frame_013.png" id="21_ot5ec"]
+[ext_resource type="Texture2D" uid="uid://dq1c7nnsh2h76" path="res://Sprites/Gifs/confetti-png-frames/frame_014.png" id="22_aok0f"]
+[ext_resource type="Texture2D" uid="uid://ba4adu6rs5q2p" path="res://Sprites/Gifs/confetti-png-frames/frame_015.png" id="23_64lof"]
+[ext_resource type="Texture2D" uid="uid://cby1v1so3bwvg" path="res://Sprites/Gifs/confetti-png-frames/frame_016.png" id="24_b4mik"]
+[ext_resource type="Texture2D" uid="uid://bb4rkw20uyek0" path="res://Sprites/Gifs/confetti-png-frames/frame_017.png" id="25_urine"]
+[ext_resource type="Texture2D" uid="uid://bfg0wec08w1t5" path="res://Sprites/Gifs/confetti-png-frames/frame_018.png" id="26_5vy51"]
+[ext_resource type="Texture2D" uid="uid://cktmi50dnrkmk" path="res://Sprites/Gifs/confetti-png-frames/frame_019.png" id="27_o2owy"]
+[ext_resource type="Texture2D" uid="uid://bk7teechxxax" path="res://Sprites/Gifs/confetti-png-frames/frame_020.png" id="28_ylsbi"]
+[ext_resource type="Texture2D" uid="uid://dkum186k4q8gc" path="res://Sprites/Gifs/confetti-png-frames/frame_021.png" id="29_ceghn"]
+[ext_resource type="Texture2D" uid="uid://8ktqcjq8d50r" path="res://Sprites/Gifs/confetti-png-frames/frame_022.png" id="30_3h4bx"]
+[ext_resource type="Texture2D" uid="uid://wqgs06ip2xg0" path="res://Sprites/Gifs/confetti-png-frames/frame_023.png" id="31_xg142"]
+[ext_resource type="Texture2D" uid="uid://502rsl0f551c" path="res://Sprites/Gifs/confetti-png-frames/frame_024.png" id="32_rlvxq"]
+[ext_resource type="Texture2D" uid="uid://civqc3uwtdc7u" path="res://Sprites/Gifs/confetti-png-frames/frame_025.png" id="33_0fjpc"]
+[ext_resource type="Texture2D" uid="uid://c00sp20blpovv" path="res://Sprites/Gifs/confetti-png-frames/frame_026.png" id="34_gdwd6"]
+[ext_resource type="Texture2D" uid="uid://di8d5y10000ek" path="res://Sprites/Gifs/confetti-png-frames/frame_027.png" id="35_cmq5c"]
+[ext_resource type="Texture2D" uid="uid://cu3hpgc2j8atc" path="res://Sprites/Gifs/confetti-png-frames/frame_028.png" id="36_7t1gx"]
+[ext_resource type="Texture2D" uid="uid://cn4tl0pxcmc3k" path="res://Sprites/Gifs/confetti-png-frames/frame_029.png" id="37_mfvrx"]
+[ext_resource type="Texture2D" uid="uid://dxv0haw30gb2u" path="res://Sprites/Gifs/confetti-png-frames/frame_030.png" id="38_ilwxp"]
+[ext_resource type="Texture2D" uid="uid://cfnlx63paa042" path="res://Sprites/Gifs/confetti-png-frames/frame_031.png" id="39_xjjvj"]
+[ext_resource type="Texture2D" uid="uid://dnr5lxio3rdwk" path="res://Sprites/Gifs/confetti-png-frames/frame_032.png" id="40_jab21"]
+[ext_resource type="Texture2D" uid="uid://c7vxky75u75bk" path="res://Sprites/Gifs/confetti-png-frames/frame_033.png" id="41_8dylv"]
+[ext_resource type="Texture2D" uid="uid://d3nmnwrb0417w" path="res://Sprites/Gifs/confetti-png-frames/frame_034.png" id="42_qv1an"]
+[ext_resource type="Texture2D" uid="uid://c4de8x5wf871f" path="res://Sprites/Gifs/confetti-png-frames/frame_035.png" id="43_ja2pg"]
+[ext_resource type="Texture2D" uid="uid://yfi7p4ie32m1" path="res://Sprites/Gifs/confetti-png-frames/frame_036.png" id="44_0wopu"]
+[ext_resource type="Texture2D" uid="uid://d2xmvc1ph7y4n" path="res://Sprites/Gifs/confetti-png-frames/frame_037.png" id="45_na2ur"]
+[ext_resource type="Texture2D" uid="uid://bkm41du1xi6ng" path="res://Sprites/Gifs/confetti-png-frames/frame_038.png" id="46_rlvdk"]
+[ext_resource type="Texture2D" uid="uid://dd6vu583imp14" path="res://Sprites/Gifs/confetti-png-frames/frame_039.png" id="47_t6wb6"]
+[ext_resource type="Texture2D" uid="uid://l1qgsef40uxd" path="res://Sprites/Gifs/confetti-png-frames/frame_040.png" id="48_fvjqb"]
+[ext_resource type="Texture2D" uid="uid://qq1f1c6l4rcc" path="res://Sprites/Gifs/confetti-png-frames/frame_041.png" id="49_b05pg"]
+[ext_resource type="Texture2D" uid="uid://doxvt70mfhkbp" path="res://Sprites/Gifs/confetti-png-frames/frame_042.png" id="50_bdqux"]
+[ext_resource type="Texture2D" uid="uid://bk76w5ntnomij" path="res://Sprites/Gifs/confetti-png-frames/frame_043.png" id="51_e1jjv"]
+[ext_resource type="Texture2D" uid="uid://ckde8ulrcd638" path="res://Sprites/Gifs/confetti-png-frames/frame_044.png" id="52_stool"]
+[ext_resource type="Texture2D" uid="uid://clo3lmo43evh6" path="res://Sprites/Gifs/confetti-png-frames/frame_045.png" id="53_ci23i"]
+[ext_resource type="Texture2D" uid="uid://jh301bca080j" path="res://Sprites/Gifs/confetti-png-frames/frame_046.png" id="54_myryv"]
+[ext_resource type="Texture2D" uid="uid://dmhdb67aavr6x" path="res://Sprites/Gifs/confetti-png-frames/frame_047.png" id="55_bpr0e"]
+[ext_resource type="Texture2D" uid="uid://dromps2v6ricy" path="res://Sprites/Gifs/confetti-png-frames/frame_048.png" id="56_14mkc"]
+[ext_resource type="Texture2D" uid="uid://q6tfvoossc5l" path="res://Sprites/Gifs/confetti-png-frames/frame_049.png" id="57_l78ku"]
+[ext_resource type="Texture2D" uid="uid://dqtvn0ax1an7a" path="res://Sprites/Gifs/confetti-png-frames/frame_050.png" id="58_hfu3o"]
+[ext_resource type="Texture2D" uid="uid://b2f2stv6483sh" path="res://Sprites/Gifs/confetti-png-frames/frame_051.png" id="59_adgm5"]
+[ext_resource type="Texture2D" uid="uid://bl7hewbptokeg" path="res://Sprites/Gifs/confetti-png-frames/frame_052.png" id="60_qxkn4"]
+[ext_resource type="Texture2D" uid="uid://q41tejfcm8n0" path="res://Sprites/Gifs/confetti-png-frames/frame_053.png" id="61_130ps"]
+[ext_resource type="Texture2D" uid="uid://dlxcklssq7kbt" path="res://Sprites/Gifs/confetti-png-frames/frame_054.png" id="62_odn5n"]
+[ext_resource type="Texture2D" uid="uid://7s6gvk70gqjy" path="res://Sprites/Gifs/confetti-png-frames/frame_055.png" id="63_b12iu"]
+[ext_resource type="Texture2D" uid="uid://djk8ft5bqxwfc" path="res://Sprites/Gifs/confetti-png-frames/frame_056.png" id="64_gf7g1"]
+[ext_resource type="Texture2D" uid="uid://bukd8210xrja" path="res://Sprites/Gifs/confetti-png-frames/frame_057.png" id="65_102yd"]
+[ext_resource type="Texture2D" uid="uid://3j1el14262rb" path="res://Sprites/Gifs/confetti-png-frames/frame_058.png" id="66_rtmaq"]
+[ext_resource type="Texture2D" uid="uid://b3njuyfx5hi4j" path="res://Sprites/Gifs/confetti-png-frames/frame_059.png" id="67_eqnci"]
+[ext_resource type="Texture2D" uid="uid://dbt46ldfob35o" path="res://Sprites/Gifs/confetti-png-frames/frame_060.png" id="68_ojylq"]
+[ext_resource type="Texture2D" uid="uid://b4t8hi3l4bmhl" path="res://Sprites/Gifs/confetti-png-frames/frame_061.png" id="69_fle1e"]
+[ext_resource type="Texture2D" uid="uid://cqgavculfsfne" path="res://Sprites/Gifs/confetti-png-frames/frame_062.png" id="70_r1tr8"]
+[ext_resource type="Texture2D" uid="uid://cv6jaatdhecox" path="res://Sprites/Gifs/confetti-png-frames/frame_063.png" id="71_vlivj"]
+[ext_resource type="Texture2D" uid="uid://c6bnxdna2al53" path="res://Sprites/Gifs/confetti-png-frames/frame_064.png" id="72_wt5iu"]
+[ext_resource type="Texture2D" uid="uid://1doet6tig7b6" path="res://Sprites/Gifs/confetti-png-frames/frame_065.png" id="73_pmnrr"]
+[ext_resource type="Texture2D" uid="uid://b4rhjjsoxn3me" path="res://Sprites/Gifs/confetti-png-frames/frame_066.png" id="74_s8cid"]
+[ext_resource type="Texture2D" uid="uid://r8g70belidhc" path="res://Sprites/Gifs/confetti-png-frames/frame_067.png" id="75_0w4wg"]
+[ext_resource type="Texture2D" uid="uid://c6cyba8cuhl5w" path="res://Sprites/Gifs/confetti-png-frames/frame_068.png" id="76_dllok"]
+[ext_resource type="Texture2D" uid="uid://dbbj2odk58e15" path="res://Sprites/Gifs/confetti-png-frames/frame_069.png" id="77_0t4jf"]
+[ext_resource type="Texture2D" uid="uid://dvqxg4wguvgid" path="res://Sprites/Gifs/confetti-png-frames/frame_070.png" id="78_daoo8"]
+[ext_resource type="Texture2D" uid="uid://dalbfsnepth1x" path="res://Sprites/Gifs/confetti-png-frames/frame_071.png" id="79_fnc5k"]
+[ext_resource type="Texture2D" uid="uid://cj5gcw7ulk1hc" path="res://Sprites/Gifs/confetti-png-frames/frame_072.png" id="80_658pa"]
+[ext_resource type="Texture2D" uid="uid://bsjj65fgu6k1x" path="res://Sprites/Gifs/confetti-png-frames/frame_073.png" id="81_gax0l"]
+[ext_resource type="Texture2D" uid="uid://eqf66k0mxlsn" path="res://Sprites/Gifs/confetti-png-frames/frame_074.png" id="82_11vbv"]
+[ext_resource type="Texture2D" uid="uid://yys3vaw3ju8d" path="res://Sprites/Gifs/confetti-png-frames/frame_075.png" id="83_m6w5j"]
+[ext_resource type="Texture2D" uid="uid://cp1gu52qsgd20" path="res://Sprites/Gifs/confetti-png-frames/frame_076.png" id="84_hprjy"]
+[ext_resource type="Texture2D" uid="uid://bp0rjbxfon05o" path="res://Sprites/Gifs/confetti-png-frames/frame_077.png" id="85_qhhnr"]
+[ext_resource type="Texture2D" uid="uid://co0p0qqe8iv1b" path="res://Sprites/Gifs/confetti-png-frames/frame_078.png" id="86_32yv2"]
+[ext_resource type="Texture2D" uid="uid://crnfgp5v648sq" path="res://Sprites/Gifs/confetti-png-frames/frame_079.png" id="87_85qtq"]
+[ext_resource type="Texture2D" uid="uid://deumxnsqs1pql" path="res://Sprites/Gifs/confetti-png-frames/frame_080.png" id="88_8d8ul"]
+[ext_resource type="Texture2D" uid="uid://v6qoukuhgubi" path="res://Sprites/Gifs/confetti-png-frames/frame_081.png" id="89_tctli"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bo1nx"]
 texture = ExtResource("1_jjgbg")
@@ -216,17 +301,271 @@ sources/0 = SubResource("TileSetAtlasSource_bo1nx")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ahg1b"]
 size = Vector2(26, 26)
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_ahg1b"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_33qc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_e6rcu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4gyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_32dfi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_cf2bd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_lpdpw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_jrou0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j2g22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_phube")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_t014q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_nb1ia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_3ahwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_b4xsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ot5ec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_aok0f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_64lof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_b4mik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_urine")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_5vy51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_o2owy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ylsbi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ceghn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_3h4bx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_xg142")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_rlvxq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_0fjpc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_gdwd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_cmq5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_7t1gx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_mfvrx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ilwxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_xjjvj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_jab21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_8dylv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_qv1an")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_ja2pg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_0wopu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_na2ur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_rlvdk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_t6wb6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_fvjqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_b05pg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_bdqux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_e1jjv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_stool")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_ci23i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_myryv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_bpr0e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_14mkc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_l78ku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_hfu3o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_adgm5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_qxkn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_130ps")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_odn5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_b12iu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_gf7g1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_102yd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_rtmaq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_eqnci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_ojylq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_fle1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_r1tr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_vlivj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_wt5iu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_pmnrr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_s8cid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_0w4wg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_dllok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_0t4jf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_daoo8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_fnc5k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_658pa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_gax0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_11vbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_m6w5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_hprjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_qhhnr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_32yv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_85qtq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_8d8ul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_tctli")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 30.0
+}]
+
 [node name="Main" type="Node2D" unique_id=1640095242]
 
 [node name="BaseLayer" type="TileMapLayer" parent="." unique_id=1301728926]
-tile_map_data = PackedByteArray("AADs//X/AAABAAAAAADt//X/AAACAAAAAADt//b/AAAEAAAAAADs//b/AAABAAEAAADs//f/AAABAAEAAADs//j/AAABAAEAAADs//n/AAABAAEAAADt//j/AAADAAEAAADt//f/AAADAAEAAADt//n/AAADAAEAAADt//r/AAADAAEAAADt//v/AAADAAEAAADt//z/AAADAAEAAADt//3/AAADAAEAAADs//r/AAABAAEAAADs//v/AAABAAEAAADs//z/AAABAAEAAADs//3/AAABAAEAAADt//7/AAADAAEAAADt////AAADAAEAAADt/wAAAAADAAEAAADt/wEAAAADAAEAAADt/wIAAAADAAEAAADt/wMAAAADAAEAAADt/wQAAAADAAEAAADt/wUAAAADAAEAAADt/wYAAAADAAEAAADt/wcAAAADAAEAAADt/wgAAAADAAEAAADt/wkAAAAEAAEAAADt/woAAAACAAIAAADs/woAAAABAAIAAADs/wkAAAABAAEAAADs/wgAAAABAAEAAADs/wcAAAABAAEAAADs/wYAAAABAAEAAADs/wUAAAABAAEAAADs/wQAAAABAAEAAADs/wMAAAABAAEAAADs/wIAAAABAAEAAADs/wEAAAABAAEAAADs/wAAAAABAAEAAADs////AAABAAEAAADs//7/AAABAAEAAAAEAAoAAAACAAIAAAAFAAoAAAACAAIAAAAGAAoAAAACAAIAAAAHAAoAAAACAAIAAAADAAoAAAACAAIAAAACAAoAAAACAAIAAAABAAoAAAACAAIAAAAAAAoAAAACAAIAAAD//woAAAACAAIAAAD+/woAAAACAAIAAAD9/woAAAACAAIAAAD8/woAAAACAAIAAAD7/woAAAACAAIAAAD6/woAAAACAAIAAAD5/woAAAACAAIAAAD4/woAAAACAAIAAAD3/woAAAACAAIAAAD2/woAAAACAAIAAAD1/woAAAACAAIAAAD0/woAAAACAAIAAADz/woAAAACAAIAAADy/woAAAACAAIAAADx/woAAAACAAIAAADw/woAAAACAAIAAADv/woAAAACAAIAAADu/woAAAACAAIAAAAIAAoAAAACAAIAAAAJAAoAAAACAAIAAAAKAAoAAAACAAIAAAALAAoAAAACAAIAAAAMAAoAAAACAAIAAAANAAoAAAACAAIAAAATAAkAAAADAAEAAAATAAgAAAADAAEAAAASAAgAAAABAAEAAAASAAcAAAABAAEAAAASAAYAAAABAAEAAAASAAUAAAABAAEAAAASAAQAAAABAAEAAAASAAkAAAAFAAEAAAATAAcAAAADAAEAAAATAAYAAAADAAEAAAATAAUAAAADAAEAAAATAAQAAAADAAEAAAATAAMAAAADAAEAAAATAAIAAAADAAEAAAATAAEAAAADAAEAAAATAAAAAAADAAEAAAATAP//AAADAAEAAAATAP7/AAADAAEAAAATAP3/AAADAAEAAAATAPz/AAADAAEAAAATAPv/AAADAAEAAAATAPr/AAADAAEAAAATAPn/AAADAAEAAAATAPj/AAADAAEAAAATAPf/AAADAAEAAAATAPb/AAADAAEAAAATAPX/AAADAAAAAAASAPX/AAACAAAAAAASAPb/AAAFAAAAAAASAPf/AAABAAEAAAASAPj/AAABAAEAAAASAPn/AAABAAEAAAASAPr/AAABAAEAAAASAPv/AAABAAEAAAASAPz/AAABAAEAAAASAP3/AAABAAEAAAASAP7/AAABAAEAAAASAP//AAABAAEAAAASAAAAAAABAAEAAAASAAEAAAABAAEAAAASAAIAAAABAAEAAAASAAMAAAABAAEAAAARAAkAAAACAAAAAAAQAAkAAAACAAAAAAAPAAkAAAACAAAAAAAOAAkAAAACAAAAAAANAAkAAAACAAAAAAAMAAkAAAACAAAAAAALAAkAAAACAAAAAAAKAAkAAAACAAAAAAAJAAkAAAACAAAAAAAIAAkAAAACAAAAAAAHAAkAAAACAAAAAAAGAAkAAAACAAAAAAAFAAkAAAACAAAAAAD//wkAAAACAAAAAAAAAAkAAAACAAAAAAABAAkAAAACAAAAAAACAAkAAAACAAAAAAADAAkAAAACAAAAAAAEAAkAAAACAAAAAAD+/wkAAAACAAAAAAD9/wkAAAACAAAAAAD8/wkAAAACAAAAAAD7/wkAAAACAAAAAAD6/wkAAAACAAAAAAD5/wkAAAACAAAAAAD4/wkAAAACAAAAAAD3/wkAAAACAAAAAAD2/wkAAAACAAAAAAD1/wkAAAACAAAAAAD0/wkAAAACAAAAAADz/wkAAAACAAAAAADy/wkAAAACAAAAAADx/wkAAAACAAAAAADw/wkAAAACAAAAAADv/wkAAAACAAAAAADu/wkAAAACAAAAAAAOAAoAAAACAAIAAAAPAAoAAAACAAIAAAAQAAoAAAACAAIAAAARAAoAAAACAAIAAAASAAoAAAACAAIAAAATAAoAAAADAAIAAADu//X/AAACAAAAAADv//X/AAACAAAAAADw//X/AAACAAAAAADx//X/AAACAAAAAADy//X/AAACAAAAAADz//X/AAACAAAAAAD0//X/AAACAAAAAAD1//X/AAACAAAAAAD2//X/AAACAAAAAAD3//X/AAACAAAAAAD4//X/AAACAAAAAAD5//X/AAACAAAAAAD6//X/AAACAAAAAAD7//X/AAACAAAAAAD8//X/AAACAAAAAAD9//X/AAACAAAAAAD+//X/AAACAAAAAAD///X/AAACAAAAAAAAAPX/AAACAAAAAAABAPX/AAACAAAAAAACAPX/AAACAAAAAAADAPX/AAACAAAAAAAEAPX/AAACAAAAAAAFAPX/AAACAAAAAAAGAPX/AAACAAAAAAAHAPX/AAACAAAAAAAIAPX/AAACAAAAAAAJAPX/AAACAAAAAAAKAPX/AAACAAAAAAALAPX/AAACAAAAAAAMAPX/AAACAAAAAAANAPX/AAACAAAAAAAOAPX/AAACAAAAAAAPAPX/AAACAAAAAAAQAPX/AAACAAAAAAARAPX/AAACAAAAAAARAPb/AAACAAIAAAAQAPb/AAACAAIAAAAPAPb/AAACAAIAAAAOAPb/AAACAAIAAAANAPb/AAACAAIAAAAMAPb/AAACAAIAAAALAPb/AAACAAIAAAAKAPb/AAACAAIAAAAJAPb/AAACAAIAAAAIAPb/AAACAAIAAAAHAPb/AAACAAIAAAAGAPb/AAACAAIAAAAFAPb/AAACAAIAAAAEAPb/AAACAAIAAAADAPb/AAACAAIAAAACAPb/AAACAAIAAAABAPb/AAACAAIAAAAAAPb/AAACAAIAAAD///b/AAACAAIAAAD+//b/AAACAAIAAAD9//b/AAACAAIAAAD8//b/AAACAAIAAAD7//b/AAACAAIAAAD6//b/AAACAAIAAAD5//b/AAACAAIAAAD4//b/AAACAAIAAAD3//b/AAACAAIAAAD2//b/AAACAAIAAAD1//b/AAACAAIAAAD0//b/AAACAAIAAADz//b/AAACAAIAAADy//b/AAACAAIAAADx//b/AAACAAIAAADw//b/AAACAAIAAADv//b/AAACAAIAAADu//b/AAACAAIAAAD5/wQAAAABAAIAAAD5/wMAAAABAAEAAAD5/wIAAAABAAAAAAD6/wIAAAACAAAAAAD7/wIAAAACAAAAAAD8/wIAAAACAAAAAAD9/wIAAAACAAAAAAD+/wIAAAADAAAAAAD+/wMAAAADAAEAAAD+/wQAAAADAAIAAAD9/wQAAAABAAIAAAD9/wMAAAAFAAAAAAD8/wMAAAACAAIAAAD7/wMAAAACAAIAAAD6/wMAAAAEAAAAAAD6/wQAAAADAAIAAAABAAQAAAABAAIAAAABAAMAAAABAAEAAAABAAIAAAABAAAAAAACAAIAAAACAAAAAAACAAMAAAAEAAAAAAACAAQAAAADAAIAAAADAAIAAAACAAAAAAAEAAIAAAACAAAAAAAFAAIAAAACAAAAAAAFAAMAAAAFAAAAAAAEAAMAAAACAAIAAAADAAMAAAACAAIAAAAGAAIAAAADAAAAAAAGAAMAAAADAAEAAAAGAAQAAAADAAIAAAAFAAQAAAABAAIAAAAJAAQAAAABAAIAAAAJAAMAAAABAAEAAAAJAAIAAAABAAAAAAAKAAIAAAACAAAAAAALAAIAAAACAAAAAAAMAAIAAAACAAAAAAAKAAMAAAAEAAAAAAAKAAQAAAADAAIAAAALAAMAAAACAAIAAAAMAAMAAAACAAIAAAANAAMAAAAFAAAAAAANAAIAAAACAAAAAAAOAAIAAAADAAAAAAAOAAMAAAADAAEAAAAOAAQAAAADAAIAAAANAAQAAAABAAIAAAD2/wQAAAADAAIAAAD2/wMAAAADAAEAAAD2/wIAAAADAAAAAAD1/wIAAAACAAAAAAD0/wIAAAACAAAAAADz/wIAAAACAAAAAADy/wIAAAACAAAAAADx/wIAAAABAAAAAADx/wMAAAABAAEAAADx/wQAAAABAAIAAADy/wQAAAADAAIAAADy/wMAAAAEAAAAAADz/wMAAAACAAIAAAD0/wMAAAACAAIAAAD1/wMAAAAFAAAAAAD1/wQAAAABAAIAAAA=")
+tile_map_data = PackedByteArray("AADs//X/AAABAAAAAADt//X/AAACAAAAAADt//b/AAAEAAAAAADs//b/AAABAAEAAADs//f/AAABAAEAAADs//j/AAABAAEAAADs//n/AAABAAEAAADt//j/AAADAAEAAADt//f/AAADAAEAAADt//n/AAADAAEAAADt//r/AAADAAEAAADt//v/AAADAAEAAADt//z/AAADAAEAAADt//3/AAADAAEAAADs//r/AAABAAEAAADs//v/AAABAAEAAADs//z/AAABAAEAAADs//3/AAABAAEAAADt//7/AAADAAEAAADt////AAADAAEAAADt/wAAAAADAAEAAADt/wEAAAADAAEAAADt/wIAAAADAAEAAADt/wMAAAADAAEAAADt/wQAAAADAAEAAADt/wUAAAADAAEAAADt/wYAAAADAAEAAADt/wcAAAADAAEAAADt/wgAAAADAAEAAADt/wkAAAAEAAEAAADt/woAAAACAAIAAADs/woAAAABAAIAAADs/wkAAAABAAEAAADs/wgAAAABAAEAAADs/wcAAAABAAEAAADs/wYAAAABAAEAAADs/wUAAAABAAEAAADs/wQAAAABAAEAAADs/wMAAAABAAEAAADs/wIAAAABAAEAAADs/wEAAAABAAEAAADs/wAAAAABAAEAAADs////AAABAAEAAADs//7/AAABAAEAAAAEAAoAAAACAAIAAAAFAAoAAAACAAIAAAAGAAoAAAACAAIAAAAHAAoAAAACAAIAAAADAAoAAAACAAIAAAACAAoAAAACAAIAAAABAAoAAAACAAIAAAAAAAoAAAACAAIAAAD//woAAAACAAIAAAD+/woAAAACAAIAAAD9/woAAAACAAIAAAD8/woAAAACAAIAAAD7/woAAAACAAIAAAD6/woAAAACAAIAAAD5/woAAAACAAIAAAD4/woAAAACAAIAAAD3/woAAAACAAIAAAD2/woAAAACAAIAAAD1/woAAAACAAIAAAD0/woAAAACAAIAAADz/woAAAACAAIAAADy/woAAAACAAIAAADx/woAAAACAAIAAADw/woAAAACAAIAAADv/woAAAACAAIAAADu/woAAAACAAIAAAAIAAoAAAACAAIAAAAJAAoAAAACAAIAAAAKAAoAAAACAAIAAAALAAoAAAACAAIAAAAMAAoAAAACAAIAAAANAAoAAAACAAIAAAATAAkAAAADAAEAAAATAAgAAAADAAEAAAASAAgAAAABAAEAAAASAAcAAAABAAEAAAASAAYAAAABAAEAAAASAAUAAAABAAEAAAASAAQAAAABAAEAAAASAAkAAAAFAAEAAAATAAcAAAADAAEAAAATAAYAAAADAAEAAAATAAUAAAADAAEAAAATAAQAAAADAAEAAAATAAMAAAADAAEAAAATAAIAAAADAAEAAAATAAEAAAADAAEAAAATAAAAAAADAAEAAAATAP//AAADAAEAAAATAP7/AAADAAEAAAATAP3/AAADAAEAAAATAPz/AAADAAEAAAATAPv/AAADAAEAAAATAPr/AAADAAEAAAATAPn/AAADAAEAAAATAPj/AAADAAEAAAATAPf/AAADAAEAAAATAPb/AAADAAEAAAATAPX/AAADAAAAAAASAPX/AAACAAAAAAASAPb/AAAFAAAAAAASAPf/AAABAAEAAAASAPj/AAABAAEAAAASAPn/AAABAAEAAAASAPr/AAABAAEAAAASAPv/AAABAAEAAAASAPz/AAABAAEAAAASAP3/AAABAAEAAAASAP7/AAABAAEAAAASAP//AAABAAEAAAASAAAAAAABAAEAAAASAAEAAAABAAEAAAASAAIAAAABAAEAAAASAAMAAAABAAEAAAARAAkAAAACAAAAAAAQAAkAAAACAAAAAAAPAAkAAAACAAAAAAAOAAkAAAACAAAAAAANAAkAAAACAAAAAAAMAAkAAAACAAAAAAALAAkAAAACAAAAAAAKAAkAAAACAAAAAAAJAAkAAAACAAAAAAAIAAkAAAACAAAAAAAHAAkAAAACAAAAAAAGAAkAAAACAAAAAAAFAAkAAAACAAAAAAD//wkAAAACAAAAAAAAAAkAAAACAAAAAAABAAkAAAACAAAAAAACAAkAAAACAAAAAAADAAkAAAACAAAAAAAEAAkAAAACAAAAAAD+/wkAAAACAAAAAAD9/wkAAAACAAAAAAD8/wkAAAACAAAAAAD7/wkAAAACAAAAAAD6/wkAAAACAAAAAAD5/wkAAAACAAAAAAD4/wkAAAACAAAAAAD3/wkAAAACAAAAAAD2/wkAAAACAAAAAAD1/wkAAAACAAAAAAD0/wkAAAACAAAAAADz/wkAAAACAAAAAADy/wkAAAACAAAAAADx/wkAAAACAAAAAADw/wkAAAACAAAAAADv/wkAAAACAAAAAADu/wkAAAACAAAAAAAOAAoAAAACAAIAAAAPAAoAAAACAAIAAAAQAAoAAAACAAIAAAARAAoAAAACAAIAAAASAAoAAAACAAIAAAATAAoAAAADAAIAAADu//X/AAACAAAAAADv//X/AAACAAAAAADw//X/AAACAAAAAADx//X/AAACAAAAAADy//X/AAACAAAAAADz//X/AAACAAAAAAD0//X/AAACAAAAAAD1//X/AAACAAAAAAD2//X/AAACAAAAAAD3//X/AAACAAAAAAD4//X/AAACAAAAAAD5//X/AAACAAAAAAD6//X/AAACAAAAAAD7//X/AAACAAAAAAD8//X/AAACAAAAAAD9//X/AAACAAAAAAD+//X/AAACAAAAAAD///X/AAACAAAAAAAAAPX/AAACAAAAAAABAPX/AAACAAAAAAACAPX/AAACAAAAAAADAPX/AAACAAAAAAAEAPX/AAACAAAAAAAFAPX/AAACAAAAAAAGAPX/AAACAAAAAAAHAPX/AAACAAAAAAAIAPX/AAACAAAAAAAJAPX/AAACAAAAAAAKAPX/AAACAAAAAAALAPX/AAACAAAAAAAMAPX/AAACAAAAAAANAPX/AAACAAAAAAAOAPX/AAACAAAAAAAPAPX/AAACAAAAAAAQAPX/AAACAAAAAAARAPX/AAACAAAAAAARAPb/AAACAAIAAAAQAPb/AAACAAIAAAAPAPb/AAACAAIAAAAOAPb/AAACAAIAAAANAPb/AAACAAIAAAAMAPb/AAACAAIAAAALAPb/AAACAAIAAAAKAPb/AAACAAIAAAAJAPb/AAACAAIAAAAIAPb/AAACAAIAAAAHAPb/AAACAAIAAAAGAPb/AAACAAIAAAAFAPb/AAACAAIAAAAEAPb/AAACAAIAAAADAPb/AAACAAIAAAACAPb/AAACAAIAAAABAPb/AAACAAIAAAAAAPb/AAACAAIAAAD///b/AAACAAIAAAD+//b/AAACAAIAAAD9//b/AAACAAIAAAD8//b/AAACAAIAAAD7//b/AAACAAIAAAD6//b/AAACAAIAAAD5//b/AAACAAIAAAD4//b/AAACAAIAAAD3//b/AAACAAIAAAD2//b/AAACAAIAAAD1//b/AAACAAIAAAD0//b/AAACAAIAAADz//b/AAACAAIAAADy//b/AAACAAIAAADx//b/AAACAAIAAADw//b/AAACAAIAAADv//b/AAACAAIAAADu//b/AAACAAIAAAD6/wQAAAABAAMAAADy/wQAAAABAAMAAADz/wQAAAACAAMAAAD0/wQAAAACAAMAAAD7/wQAAAACAAMAAAD8/wQAAAACAAMAAAADAAQAAAACAAMAAAAEAAQAAAACAAMAAAALAAQAAAACAAMAAAAMAAQAAAACAAMAAAAFAAQAAAADAAMAAAANAAQAAAADAAMAAAD1/wQAAAADAAMAAAD9/wQAAAADAAMAAAACAAQAAAABAAMAAAAKAAQAAAABAAMAAAA=")
 tile_set = SubResource("TileSet_7u77a")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1906450553]
 position_smoothing_enabled = true
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=1983635785 node_paths=PackedStringArray("bullet_pool")]
-position = Vector2(0, 100)
+position = Vector2(0, 120)
 collision_mask = 4
 script = ExtResource("2_8gbba")
 bullet_pool = NodePath("FactoryPool")
@@ -246,17 +585,82 @@ shape = SubResource("RectangleShape2D_ahg1b")
 script = ExtResource("4_kry3j")
 metadata/_custom_type_script = "uid://bvmys1fjmei6w"
 
-[node name="Enemy" parent="." unique_id=1007035444 instance=ExtResource("5_kry3j")]
-position = Vector2(-217, -100)
+[node name="Enemies" type="Node2D" parent="." unique_id=616424064]
 
-[node name="Enemy2" parent="." unique_id=645881807 instance=ExtResource("5_kry3j")]
-position = Vector2(-168, -99)
+[node name="Spooky Enemies" type="Node2D" parent="Enemies" unique_id=801607862]
 
-[node name="Enemy3" parent="." unique_id=1723612792 instance=ExtResource("5_kry3j")]
-position = Vector2(-117, -102)
+[node name="Enemy2" parent="Enemies/Spooky Enemies" unique_id=1007035444 instance=ExtResource("5_kry3j")]
+position = Vector2(0, -110)
 
-[node name="Enemy4" parent="." unique_id=1372029852 instance=ExtResource("5_kry3j")]
-position = Vector2(-65, -103)
+[node name="Enemy" parent="Enemies/Spooky Enemies" unique_id=1213432938 instance=ExtResource("5_kry3j")]
+position = Vector2(-160, -110)
 
-[node name="Enemy5" parent="." unique_id=1773326421 instance=ExtResource("5_kry3j")]
-position = Vector2(-10, -101)
+[node name="Enemy3" parent="Enemies/Spooky Enemies" unique_id=1832007542 instance=ExtResource("5_kry3j")]
+position = Vector2(160, -110)
+
+[node name="Angry Enemies" type="Node2D" parent="Enemies" unique_id=653321006]
+
+[node name="Enemy" parent="Enemies/Angry Enemies" unique_id=1244984946 instance=ExtResource("6_21xkr")]
+position = Vector2(-200, -50)
+
+[node name="Enemy2" parent="Enemies/Angry Enemies" unique_id=1141429282 instance=ExtResource("6_21xkr")]
+position = Vector2(-150, -50)
+
+[node name="Enemy3" parent="Enemies/Angry Enemies" unique_id=1832893723 instance=ExtResource("6_21xkr")]
+position = Vector2(-100, -50)
+
+[node name="Enemy4" parent="Enemies/Angry Enemies" unique_id=1696548853 instance=ExtResource("6_21xkr")]
+position = Vector2(-50, -50)
+
+[node name="Enemy5" parent="Enemies/Angry Enemies" unique_id=1963311136 instance=ExtResource("6_21xkr")]
+position = Vector2(0, -50)
+
+[node name="Enemy6" parent="Enemies/Angry Enemies" unique_id=1970974397 instance=ExtResource("6_21xkr")]
+position = Vector2(50, -50)
+
+[node name="Enemy7" parent="Enemies/Angry Enemies" unique_id=174416806 instance=ExtResource("6_21xkr")]
+position = Vector2(100, -50)
+
+[node name="Enemy8" parent="Enemies/Angry Enemies" unique_id=2009426405 instance=ExtResource("6_21xkr")]
+position = Vector2(150, -50)
+
+[node name="Enemy9" parent="Enemies/Angry Enemies" unique_id=1750457196 instance=ExtResource("6_21xkr")]
+position = Vector2(200, -50)
+
+[node name="Basic Enemies" type="Node2D" parent="Enemies" unique_id=667410017]
+
+[node name="Enemy" parent="Enemies/Basic Enemies" unique_id=245398385 instance=ExtResource("7_6bp64")]
+position = Vector2(-200, -10)
+
+[node name="Enemy2" parent="Enemies/Basic Enemies" unique_id=163922359 instance=ExtResource("7_6bp64")]
+position = Vector2(-150, -10)
+
+[node name="Enemy3" parent="Enemies/Basic Enemies" unique_id=1925538724 instance=ExtResource("7_6bp64")]
+position = Vector2(-100, -10)
+
+[node name="Enemy4" parent="Enemies/Basic Enemies" unique_id=1248899280 instance=ExtResource("7_6bp64")]
+position = Vector2(-50, -10)
+
+[node name="Enemy5" parent="Enemies/Basic Enemies" unique_id=300161288 instance=ExtResource("7_6bp64")]
+position = Vector2(0, -10)
+
+[node name="Enemy6" parent="Enemies/Basic Enemies" unique_id=2004439989 instance=ExtResource("7_6bp64")]
+position = Vector2(50, -10)
+
+[node name="Enemy7" parent="Enemies/Basic Enemies" unique_id=238337898 instance=ExtResource("7_6bp64")]
+position = Vector2(100, -10)
+
+[node name="Enemy8" parent="Enemies/Basic Enemies" unique_id=1785527595 instance=ExtResource("7_6bp64")]
+position = Vector2(150, -10)
+
+[node name="Enemy9" parent="Enemies/Basic Enemies" unique_id=1623850265 instance=ExtResource("7_6bp64")]
+position = Vector2(200, -10)
+
+[node name="Confetti" type="AnimatedSprite2D" parent="." unique_id=455643947]
+visible = false
+scale = Vector2(1.2613238, 1.261324)
+sprite_frames = SubResource("SpriteFrames_ahg1b")
+frame_progress = 0.29034272
+script = ExtResource("8_344ge")
+
+[connection signal="animation_finished" from="Confetti" to="Confetti" method="_on_animation_finished"]

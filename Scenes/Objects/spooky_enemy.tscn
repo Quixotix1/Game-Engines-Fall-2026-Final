@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d4al2eocsyjj0"]
+
+[ext_resource type="Script" uid="uid://cbkrh0ow2os6" path="res://Scripts/Enemies/enemy.gd" id="1_bpjwm"]
+[ext_resource type="Texture2D" uid="uid://b57b7n2lao0qn" path="res://Sprites/three_eyed_guy.png" id="2_bpjwm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c4dyq"]
+size = Vector2(64, 64)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1007035444 groups=["enemy"]]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_bpjwm")
+bullet_shot_chance = 0.25
+move_down_time = 0.5
+speed = 50.0
+acceleration = 1000.0
+metadata/_custom_type_script = "uid://dstu3w7j4ut7q"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1750808265]
+texture = ExtResource("2_bpjwm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=860423834]
+shape = SubResource("RectangleShape2D_c4dyq")

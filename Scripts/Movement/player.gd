@@ -16,6 +16,7 @@ func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("x"):
 		var bullet = bullet_pool.pull_from_pool()
 		bullet.position = self.position
+	
 
 func _die() -> void:
 	queue_free()

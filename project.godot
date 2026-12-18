@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 Factory="*uid://qgoajgdmr5oh"
 EventBus="*uid://buxrx0egb4unl"
+RestartManager="*uid://b6t6sh1f5sin"
 
 [display]
 
