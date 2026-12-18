@@ -1,3 +1,4 @@
+@abstract
 class_name Constants
 
 const SCENE_PATHS: Dictionary = {
