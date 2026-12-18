@@ -21,13 +21,52 @@ func spawn_scene(object_identifier: String, position: Vector3, rotation: Vector3
 ```
 The factory pattern is simply a way to abstract construction architecture away from individual scripts, decoupling the classes from the objects they need to construct.
 
-In this project, the implementation of the factory pattern is [TBD].
+In this project, the implementation of the factory pattern primarily revolves around how the enemies shoot bullets. The below is the exact script for bullet firing in the enemy class.
+
+```python
+func try_shoot_bullet(chance: float):
+	var roll = randf_range(0.0, 1.0)
+	if roll < chance:
+		Factory.spawn_scene(Constants.SCENE_PATHS.enemy_bullet, self.position, self.rotation)
+```
+Furthermore, when the factory needs to be cleared upon restart, the clear_spawner function is run in the RestartManager singleton which will be touched on below.
+```python
+func _process(delta: float) -> void:
+	if Input.is_action_just_pressed("space"):
+		Factory.clear_spawner()
+		get_tree().change_scene_to_file(Constants.SCENE_PATHS.main_scene)
+```
 
 ## Singleton Pattern Architecture
-[SCREENSHOT OF GLOBALS]
+<img width="1783" height="1078" alt="image" src="https://github.com/user-attachments/assets/1efa5942-f0af-4fb9-895e-de3e4f49882a" />
+
 The singleton pattern is a way to assert that only a single instance of a script should exist, and to provide a global entry point to that script. Godot has a built-in architecture for this in its autoload system, enabling a developer to convert any Node-based object into a singleton entirely within the UI.
 
-In this project, the implementation of the singleton pattern is [TBD].
+In this project, the implementation of the singleton pattern is, firstly, in the factory. The factory pattern is made entirely global and all objects that are spawned by the factory are abstracted via a "UID" which is Godot's way of storing file data. In order to access these UIDs, a Constants file stores scene paths to every object, using an easily memorable string parameter to store the file data.
+
+```python
+@abstract
+class_name Constants
+
+const SCENE_PATHS: Dictionary = {
+	# Bullets
+	"player_bullet" : "uid://dma2vf2qwrlt",
+	"enemy_bullet" : "uid://csa2qefmnqf2a",
+	
+	# Scenes
+	"main_scene" : "uid://dfi7sud2ms6ii",
+	
+	"null" : ""
+}
+```
+The second singleton is an EventBus. This is simply a way of storing observers that need to be accessed globally, such as when an enemy dies to update the UI or when an enemy hits the wall to update its state.
+```python
+extends Node
+
+var any_enemy_hits_wall: Observer = Observer.new() 
+var enemy_dies: Observer = Observer.new()	
+```
+The last singleton is the RestartManager. This script, as outlined prior, simply allows the player to restart the game at any point by pressing [Spacebar] and clears the Factory each time (which is necessary as it is a singleton and would otherwise be preserved after changing scenes).
 
 ## Observer Pattern Architecture
 ```python
