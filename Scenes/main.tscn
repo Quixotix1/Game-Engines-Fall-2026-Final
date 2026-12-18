@@ -91,6 +91,7 @@
 [ext_resource type="Texture2D" uid="uid://crnfgp5v648sq" path="res://Sprites/Gifs/confetti-png-frames/frame_079.png" id="87_85qtq"]
 [ext_resource type="Texture2D" uid="uid://deumxnsqs1pql" path="res://Sprites/Gifs/confetti-png-frames/frame_080.png" id="88_8d8ul"]
 [ext_resource type="Texture2D" uid="uid://v6qoukuhgubi" path="res://Sprites/Gifs/confetti-png-frames/frame_081.png" id="89_tctli"]
+[ext_resource type="Script" uid="uid://gh5ftsc3iihv" path="res://Scripts/Utilities/ui_manager.gd" id="92_p4gyq"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bo1nx"]
 texture = ExtResource("1_jjgbg")
@@ -638,31 +639,31 @@ position = Vector2(200, -50)
 
 [node name="Basic Enemies" type="Node2D" parent="Enemies" unique_id=667410017]
 
-[node name="Enemy" parent="Enemies/Basic Enemies" unique_id=245398385 instance=ExtResource("7_6bp64")]
+[node name="Enemy" parent="Enemies/Basic Enemies" unique_id=245398385 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(-200, -10)
 
-[node name="Enemy2" parent="Enemies/Basic Enemies" unique_id=163922359 instance=ExtResource("7_6bp64")]
+[node name="Enemy2" parent="Enemies/Basic Enemies" unique_id=163922359 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(-150, -10)
 
-[node name="Enemy3" parent="Enemies/Basic Enemies" unique_id=1925538724 instance=ExtResource("7_6bp64")]
+[node name="Enemy3" parent="Enemies/Basic Enemies" unique_id=1925538724 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(-100, -10)
 
-[node name="Enemy4" parent="Enemies/Basic Enemies" unique_id=1248899280 instance=ExtResource("7_6bp64")]
+[node name="Enemy4" parent="Enemies/Basic Enemies" unique_id=1248899280 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(-50, -10)
 
-[node name="Enemy5" parent="Enemies/Basic Enemies" unique_id=300161288 instance=ExtResource("7_6bp64")]
+[node name="Enemy5" parent="Enemies/Basic Enemies" unique_id=300161288 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(0, -10)
 
-[node name="Enemy6" parent="Enemies/Basic Enemies" unique_id=2004439989 instance=ExtResource("7_6bp64")]
+[node name="Enemy6" parent="Enemies/Basic Enemies" unique_id=2004439989 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(50, -10)
 
-[node name="Enemy7" parent="Enemies/Basic Enemies" unique_id=238337898 instance=ExtResource("7_6bp64")]
+[node name="Enemy7" parent="Enemies/Basic Enemies" unique_id=238337898 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(100, -10)
 
-[node name="Enemy8" parent="Enemies/Basic Enemies" unique_id=1785527595 instance=ExtResource("7_6bp64")]
+[node name="Enemy8" parent="Enemies/Basic Enemies" unique_id=1785527595 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(150, -10)
 
-[node name="Enemy9" parent="Enemies/Basic Enemies" unique_id=1623850265 instance=ExtResource("7_6bp64")]
+[node name="Enemy9" parent="Enemies/Basic Enemies" unique_id=1623850265 groups=["enemy"] instance=ExtResource("7_6bp64")]
 position = Vector2(200, -10)
 
 [node name="Confetti" type="AnimatedSprite2D" parent="." unique_id=455643947]
@@ -671,6 +672,27 @@ scale = Vector2(1.2613238, 1.261324)
 sprite_frames = SubResource("SpriteFrames_ahg1b")
 frame_progress = 0.052593958
 script = ExtResource("8_344ge")
+
+[node name="UI" type="Control" parent="." unique_id=16368924 node_paths=PackedStringArray("score_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("92_p4gyq")
+score_label = NodePath("Score")
+
+[node name="Score" type="RichTextLabel" parent="UI" unique_id=303371890]
+texture_filter = 1
+layout_mode = 0
+offset_left = -277.0
+offset_top = -137.0
+offset_right = -118.0
+offset_bottom = -107.0
+bbcode_enabled = true
+text = "[b][color=aaccff]Score: 1000"
+fit_content = true
 
 [connection signal="body_entered" from="Player/PlayerHurtbox" to="Player/PlayerHurtbox" method="_on_body_entered"]
 [connection signal="animation_finished" from="Confetti" to="Confetti" method="_on_animation_finished"]

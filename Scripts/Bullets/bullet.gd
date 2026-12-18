@@ -20,4 +20,6 @@ func _on_collision_entered(bodies: Array[Node2D]):
 	for body in bodies:
 		if "health_component" in body:
 			body.health_component.take_damage(1)
+			if body.is_in_group("enemy"):
+				EventBus.enemy_dies.emit()
 	queue_free()
